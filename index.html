@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор полива растений</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💧 Калькулятор полива растений</h1>
+        <p>Рассчитайте оптимальный объём воды для полива вашего участка</p>
+
+        <form id="wateringForm">
+            <div class="form-group">
+                <label for="culture">Культура:</label>
+                <select id="culture" required>
+                    <option value="tomato">Томат (5 л/м²)</option>
+                    <option value="cucumber">Огурец (7 л/м²)</option>
+                    <option value="potato">Картофель (4 л/м²)</option>
+                    <option value="wheat">Пшеница (3 л/м²)</option>
+                    <option value="cabbage">Капуста (6 л/м²)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="soil">Тип почвы:</label>
+                <select id="soil">
+                    <option value="loam">Суглинок / чернозём (без изменений)</option>
+                    <option value="sandy">Песчаная (+15% к объёму)</option>
+                    <option value="clay">Глинистая (-10% к объёму)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="temperature">Температура воздуха (°C):</label>
+                <input type="number" id="temperature" step="0.1" placeholder="например, 26" required>
+            </div>
+
+            <div class="form-group">
+                <label for="area">Площадь участка (м²):</label>
+                <input type="number" id="area" step="0.1" placeholder="например, 20" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dryDays">Количество дней без осадков:</label>
+                <input type="number" id="dryDays" step="1" placeholder="например, 6" required>
+            </div>
+
+            <div class="button-group">
+                <!-- Кнопка НЕ submit, а обычная button -->
+                <button type="button" id="calcBtn">Рассчитать полив</button>
+                <button type="button" id="clearBtn">Очистить форму</button>
+            </div>
+        </form>
+
+        <div id="result" class="result-card hidden">
+            <h2>📊 Результат расчёта</h2>
+            <div id="resultContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

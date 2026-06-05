@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f2e9 0%, #c8e6df 100%);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 2rem;
+    box-shadow: 0 20px 35px rgba(0, 32, 16, 0.15);
+    padding: 2rem 2rem 2.5rem;
+    transition: all 0.2s;
+}
+
+h1 {
+    font-size: 1.9rem;
+    color: #1b5e3f;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.container > p {
+    color: #2d6a4f;
+    border-left: 4px solid #40916c;
+    padding-left: 1rem;
+    margin-bottom: 1.8rem;
+    font-weight: 500;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #1e3a2f;
+}
+
+select, input {
+    padding: 0.7rem 1rem;
+    border: 2px solid #cfe3db;
+    border-radius: 1rem;
+    font-size: 1rem;
+    transition: 0.2s;
+    background: #fefef7;
+}
+
+select:focus, input:focus {
+    outline: none;
+    border-color: #2d6a4f;
+    box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.2);
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+button {
+    flex: 1;
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.05s;
+}
+
+button:hover {
+    background: #1b5e3f;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#clearBtn {
+    background: #6c757d;
+}
+
+#clearBtn:hover {
+    background: #495057;
+}
+
+.result-card {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #f1f8f4;
+    border-radius: 1.5rem;
+    border-left: 8px solid #2d6a4f;
+    animation: fadeIn 0.4s ease;
+}
+
+.result-card h2 {
+    font-size: 1.4rem;
+    color: #1b5e3f;
+    margin-bottom: 0.8rem;
+}
+
+.result-content p {
+    margin: 0.6rem 0;
+    line-height: 1.4;
+}
+
+.water-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #0f3b2c;
+    background: #d1e7dd;
+    display: inline-block;
+    padding: 0.2rem 1rem;
+    border-radius: 3rem;
+    margin: 0.5rem 0;
+}
+
+.recommendation {
+    background: #e9ecef;
+    padding: 0.8rem 1rem;
+    border-radius: 1rem;
+    margin-top: 0.8rem;
+    font-style: italic;
+}
+
+.level-low { color: #2c6e2f; background: #e0f2e1; }
+.level-medium { color: #b45309; background: #ffede3; }
+.level-high { color: #a51b1b; background: #ffe3e3; }
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 550px) {
+    .container { padding: 1.5rem; }
+    .button-group { flex-direction: column; }
+}
